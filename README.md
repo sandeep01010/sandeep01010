@@ -21,16 +21,7 @@ I am a passionate Full Stack Developer currently working at **[EY](https://www.e
 
 * **LinkedIn:** [sandeep-upadhyay-007](https://www.google.com/search?q=https://www.linkedin.com/in/sandeep-upadhyay-007)
 * **Email:** sandeepupadhyay1101999@gmail.com
-
 ---
-
-### 💡 Quick Tips for your Profile:
-
-* **Short Bio (under your picture):** You can use a condensed version like:
-> "Java Full Stack Developer @EY | 4 YOE | Passionate about building robust backend systems and smart frontend solutions."
-
-
-* **Profile README:** To make this show up beautifully on your main page, create a new repository named exactly **`sandeep01010`**, initialize it with a `README.md` file, and paste the markdown text above inside it!
 <!--
 **sandeep01010/sandeep01010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
